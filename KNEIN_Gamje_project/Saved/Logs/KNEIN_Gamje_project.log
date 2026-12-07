@@ -1626,3 +1626,528 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.07-08.20.34:759][ 70]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.12.07-08.20.34:759][ 70]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 9592.000000, Update Interval: 342.399353
 [2026.12.07-08.21.50:562][153]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2026.12.07-08.27.10:897][ 50]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 9988.359375
+[2026.12.07-08.27.11:189][ 85]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-08.27.11:189][ 85]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 9988.645508, Update Interval: 312.116455
+[2026.12.07-08.33.04:077][674]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 10342.004883
+[2026.12.07-08.33.05:410][678]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-08.33.05:410][678]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 10343.004883, Update Interval: 328.221069
+[2026.12.07-08.39.31:695][ 37]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 10729.522461
+[2026.12.07-08.39.33:029][ 41]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-08.39.33:029][ 41]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 10730.523438, Update Interval: 322.383484
+[2026.12.07-08.42.01:076][486]LogDerivedDataCache: C:/Users/student/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2026.12.07-08.45.37:088][506]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 11094.807617
+[2026.12.07-08.45.38:421][510]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-08.45.38:421][510]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 11095.807617, Update Interval: 336.325562
+[2026.12.07-08.52.06:826][675]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 11484.431641
+[2026.12.07-08.52.07:826][678]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-08.52.07:826][678]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 11485.097656, Update Interval: 310.234070
+[2026.12.07-08.58.16:269][783]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 11853.788086
+[2026.12.07-08.58.17:270][786]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-08.58.17:270][786]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 11854.455078, Update Interval: 303.537720
+[2026.12.07-09.03.53:656][795]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 12191.073242
+[2026.12.07-09.03.54:655][798]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-09.03.54:655][798]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 12191.739258, Update Interval: 305.284576
+[2026.12.07-09.09.52:052][870]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 12549.370117
+[2026.12.07-09.09.53:385][874]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-09.09.53:385][874]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 12550.369141, Update Interval: 300.069580
+[2026.12.07-09.15.48:117][938]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 12905.331055
+[2026.12.07-09.15.49:450][942]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-09.15.49:450][942]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 12906.330078, Update Interval: 312.312378
+[2026.12.07-09.22.00:726][593]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 13277.835938
+[2026.12.07-09.22.01:726][596]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-09.22.01:726][596]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 13278.501953, Update Interval: 304.731598
+[2026.12.07-09.27.54:454][654]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 13631.476562
+[2026.12.07-09.27.55:456][657]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-09.27.55:456][657]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 13632.144531, Update Interval: 343.157440
+[2026.12.07-09.34.38:195][865]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 14035.121094
+[2026.12.07-09.34.39:195][868]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-09.34.39:195][868]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 14035.788086, Update Interval: 327.137054
+[2026.12.07-09.40.37:253][942]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 14394.087891
+[2026.12.07-09.40.38:254][945]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-09.40.38:254][945]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 14394.754883, Update Interval: 331.573853
+[2026.12.07-09.42.01:077][194]LogDerivedDataCache: C:/Users/student/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2026.12.07-09.46.40:685][ 32]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 14757.450195
+[2026.12.07-09.46.41:685][ 35]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-09.46.41:685][ 35]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 14758.117188, Update Interval: 316.267578
+[2026.12.07-09.52.42:751][118]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 15119.421875
+[2026.12.07-09.52.43:751][121]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-09.52.43:751][121]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 15120.087891, Update Interval: 345.367584
+[2026.12.07-09.59.06:822][270]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 15503.372070
+[2026.12.07-09.59.07:821][273]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-09.59.07:821][273]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 15504.038086, Update Interval: 344.799957
+[2026.12.07-10.05.28:237][414]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 15884.669922
+[2026.12.07-10.05.29:236][417]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-10.05.29:236][417]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 15885.335938, Update Interval: 340.229492
+[2026.12.07-10.11.48:487][548]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 16262.625977
+[2026.12.07-10.11.49:488][551]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-10.11.49:488][551]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 16263.292969, Update Interval: 328.526855
+[2026.12.07-10.14.12:703][210]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.07-10.14.12:719][210]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.07-10.14.12:719][210]LogPlayLevel: Creating play world package: /Game/Levels/Game_Core/UEDPIE_0_GameCore
+[2026.12.07-10.14.12:724][210]LogPlayLevel: PIE: StaticDuplicateObject took: (0.004501s)
+[2026.12.07-10.14.12:724][210]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Levels/Game_Core/GameCore.GameCore to /Game/Levels/Game_Core/UEDPIE_0_GameCore.GameCore (0.004615s)
+[2026.12.07-10.14.12:854][210]LogUObjectHash: Compacting FUObjectHashTables data took   3.18ms
+[2026.12.07-10.14.12:858][210]LogChaosDD: Creating Chaos Debug Draw Scene for world GameCore
+[2026.12.07-10.14.12:861][210]LogPlayLevel: PIE: World Init took: (0.003252s)
+[2026.12.07-10.14.12:862][210]LogAudio: Display: Creating Audio Device:                 Id: 6, Scope: Unique, Realtime: True
+[2026.12.07-10.14.12:862][210]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.07-10.14.12:862][210]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.07-10.14.12:862][210]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.07-10.14.12:862][210]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.07-10.14.12:862][210]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.07-10.14.12:862][210]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.07-10.14.12:862][210]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.07-10.14.12:862][210]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.07-10.14.12:862][210]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.07-10.14.12:863][210]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.07-10.14.12:863][210]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.07-10.14.12:865][210]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.07-10.14.12:880][210]LogAudioMixer: Display: Using Audio Hardware Device Realtek Digital Output (Realtek(R) Audio)
+[2026.12.07-10.14.12:880][210]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.07-10.14.12:880][210]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.07-10.14.12:880][210]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.07-10.14.12:882][210]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=6
+[2026.12.07-10.14.12:882][210]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=6
+[2026.12.07-10.14.12:883][210]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=6
+[2026.12.07-10.14.12:883][210]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=6
+[2026.12.07-10.14.12:883][210]LogInit: FAudioDevice initialized with ID 6.
+[2026.12.07-10.14.12:883][210]LogAudio: Display: Audio Device (ID: 6) registered with world 'GameCore'.
+[2026.12.07-10.14.12:883][210]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 6
+[2026.12.07-10.14.12:951][210]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.07-10.14.12:952][210]LogLoad: Game class is 'BP_TopDownGameMode_C'
+[2026.12.07-10.14.12:953][210]LogWorld: Bringing World /Game/Levels/Game_Core/UEDPIE_0_GameCore.GameCore up for play (max tick rate 0) at 2026.12.07-17.14.12
+[2026.12.07-10.14.12:953][210]LogWorld: Bringing up level for play took: 0.001052
+[2026.12.07-10.14.12:956][210]LogOnline: OSS: Created online subsystem instance for: :Context_13
+[2026.12.07-10.14.12:969][210]PIE: Server logged in
+[2026.12.07-10.14.12:970][210]PIE: Play in editor total start time 0.252 seconds.
+[2026.12.07-10.14.13:035][211]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.07-10.15.23:669][131]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.07-10.15.23:669][131]LogWorld: BeginTearingDown for /Game/Levels/Game_Core/UEDPIE_0_GameCore
+[2026.12.07-10.15.23:670][131]LogSlate: Window 'KNEIN_Gamje_project Preview [NetMode: Standalone 0]  (64-bit/PC D3D SM6)' being destroyed
+[2026.12.07-10.15.23:672][131]LogWorld: UWorld::CleanupWorld for GameCore, bSessionEnded=true, bCleanupResources=true
+[2026.12.07-10.15.23:672][131]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.07-10.15.23:673][131]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.07-10.15.23:677][131]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.07-10.15.23:700][131]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.07-10.15.23:700][131]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 6
+[2026.12.07-10.15.23:700][131]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6, StreamState=4
+[2026.12.07-10.15.23:702][131]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6, StreamState=2
+[2026.12.07-10.15.23:710][131]LogUObjectHash: Compacting FUObjectHashTables data took   1.45ms
+[2026.12.07-10.15.23:747][133]LogPlayLevel: Display: Destroying online subsystem :Context_13
+[2026.12.07-10.17.48:122][453]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 16614.404297
+[2026.12.07-10.17.48:447][492]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-10.17.48:447][492]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 16614.701172, Update Interval: 347.123627
+[2026.12.07-10.24.30:374][715]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 16994.193359
+[2026.12.07-10.24.30:692][753]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-10.24.30:692][753]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 16994.482422, Update Interval: 313.658264
+[2026.12.07-10.30.19:489][604]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 17323.808594
+[2026.12.07-10.30.19:806][642]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-10.30.19:806][642]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 17324.097656, Update Interval: 316.176025
+[2026.12.07-10.36.33:500][435]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 17677.349609
+[2026.12.07-10.36.33:809][472]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-10.36.33:809][472]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 17677.636719, Update Interval: 305.652649
+[2026.12.07-10.42.03:257][  1]LogDerivedDataCache: C:/Users/student/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2026.12.07-10.42.23:330][408]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 18007.599609
+[2026.12.07-10.42.23:645][446]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-10.42.23:645][446]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 18007.902344, Update Interval: 335.378876
+[2026.12.07-10.43.21:539][ 57]LogSlate: Took 0.012831 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansFallback.ttf' (3848K)
+[2026.12.07-10.46.24:024][361]LogUObjectHash: Compacting FUObjectHashTables data took   1.50ms
+[2026.12.07-10.46.27:232][707]LogUObjectHash: Compacting FUObjectHashTables data took   1.27ms
+[2026.12.07-10.46.27:236][707]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/Levels/Game_Core/GameCore' took 0.025
+[2026.12.07-10.46.27:237][707]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu] ([2] browsable assets)...
+[2026.12.07-10.46.27:241][707]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Widgets/IngridientMenu/WBP_IngridientMenu.WBP_IngridientMenu]
+[2026.12.07-10.46.27:241][707]OBJ SavePackage: Finished generating thumbnails for package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu]
+[2026.12.07-10.46.27:261][707]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Widgets/IngridientMenu/WBP_IngridientMenu_Auto4
+[2026.12.07-10.46.27:261][707]LogSavePackage: Moving 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Saved/WBP_IngridientMenu_Auto42A89D6DD463C8E31250525989FC079A4.tmp' to 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Saved/Autosaves/Game/Widgets/IngridientMenu/WBP_IngridientMenu_Auto4.uasset'
+[2026.12.07-10.46.27:261][707]LogFileHelpers: Auto-saving content packages took 0.025
+[2026.12.07-10.47.38:065][ 69]LogSlate: Took 0.003816 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensedItalic.ttf' (160K)
+[2026.12.07-10.48.34:626][828]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 18360.896484
+[2026.12.07-10.48.34:918][863]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-10.48.34:918][863]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 18361.167969, Update Interval: 310.279846
+[2026.12.07-10.49.40:593][686]LogEditorTransaction: Undo Add Variable
+[2026.12.07-10.49.41:102][699]LogEditorTransaction: Undo Remove Variable
+[2026.12.07-10.50.04:583][473]LogUObjectHash: Compacting FUObjectHashTables data took   1.19ms
+[2026.12.07-10.50.07:798][807]LogUObjectHash: Compacting FUObjectHashTables data took   1.42ms
+[2026.12.07-10.50.07:804][807]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.07-10.50.07:878][807]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu] ([2] browsable assets)...
+[2026.12.07-10.50.07:880][807]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Widgets/IngridientMenu/WBP_IngridientMenu.WBP_IngridientMenu]
+[2026.12.07-10.50.07:880][807]OBJ SavePackage: Finished generating thumbnails for package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu]
+[2026.12.07-10.50.07:900][807]LogSavePackage: Moving output files for package: /Game/Widgets/IngridientMenu/WBP_IngridientMenu
+[2026.12.07-10.50.07:900][807]LogSavePackage: Moving 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Saved/WBP_IngridientMenu4F845A124FD62645DE34FC8D52C841C6.tmp' to 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Content/Widgets/IngridientMenu/WBP_IngridientMenu.uasset'
+[2026.12.07-10.50.07:906][807]LogFileHelpers: InternalPromptForCheckoutAndSave took 101.902 ms (total: 653.364 ms)
+[2026.12.07-10.50.07:980][807]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.07-10.50.07:980][807]LogContentValidation: Enabled validators:
+[2026.12.07-10.50.07:980][807]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.07-10.50.07:980][807]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.07-10.50.07:980][807]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.07-10.50.07:980][807]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.07-10.50.07:980][807]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.07-10.50.07:980][807]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.07-10.50.07:981][807]AssetCheck: /Game/Widgets/IngridientMenu/WBP_IngridientMenu Validating asset
+[2026.12.07-10.54.42:421][552]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 18708.691406
+[2026.12.07-10.54.42:721][588]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-10.54.42:721][588]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 18708.966797, Update Interval: 337.600037
+[2026.12.07-10.56.30:356][348]LogEditorTransaction: Undo Create Reroute Node
+[2026.12.07-10.56.33:385][662]LogEditorTransaction: Undo Move Node
+[2026.12.07-10.56.33:986][732]LogEditorTransaction: Undo Add Node
+[2026.12.07-10.58.09:312][907]LogUObjectHash: Compacting FUObjectHashTables data took   1.24ms
+[2026.12.07-10.58.09:314][907]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/Levels/Game_Core/GameCore' took 0.033
+[2026.12.07-10.58.09:314][907]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu] ([2] browsable assets)...
+[2026.12.07-10.58.09:317][907]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Widgets/IngridientMenu/WBP_IngridientMenu.WBP_IngridientMenu]
+[2026.12.07-10.58.09:317][907]OBJ SavePackage: Finished generating thumbnails for package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu]
+[2026.12.07-10.58.09:336][907]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Widgets/IngridientMenu/WBP_IngridientMenu_Auto5
+[2026.12.07-10.58.09:336][907]LogSavePackage: Moving 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Saved/WBP_IngridientMenu_Auto5B58F51BF4D7D94384A1048BA8D8BED25.tmp' to 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Saved/Autosaves/Game/Widgets/IngridientMenu/WBP_IngridientMenu_Auto5.uasset'
+[2026.12.07-10.58.09:337][907]LogFileHelpers: Auto-saving content packages took 0.023
+[2026.12.07-11.01.15:481][154]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 19080.521484
+[2026.12.07-11.01.16:274][249]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-11.01.16:274][249]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 19081.265625, Update Interval: 343.378998
+[2026.12.07-11.02.27:410][751]LogUObjectHash: Compacting FUObjectHashTables data took   1.03ms
+[2026.12.07-11.07.56:370][980]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 19459.556641
+[2026.12.07-11.07.56:671][ 16]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-11.07.56:671][ 16]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 19459.833984, Update Interval: 345.191803
+[2026.12.07-11.08.22:299][ 29]LogUObjectHash: Compacting FUObjectHashTables data took   1.30ms
+[2026.12.07-11.08.22:303][ 29]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/Levels/Game_Core/GameCore' took 0.039
+[2026.12.07-11.08.22:303][ 29]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu] ([2] browsable assets)...
+[2026.12.07-11.08.22:306][ 29]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Widgets/IngridientMenu/WBP_IngridientMenu.WBP_IngridientMenu]
+[2026.12.07-11.08.22:306][ 29]OBJ SavePackage: Finished generating thumbnails for package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu]
+[2026.12.07-11.08.22:328][ 29]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Widgets/IngridientMenu/WBP_IngridientMenu_Auto6
+[2026.12.07-11.08.22:328][ 29]LogSavePackage: Moving 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Saved/WBP_IngridientMenu_Auto6921BC55B4C90AE11CB7A0FB031A81095.tmp' to 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Saved/Autosaves/Game/Widgets/IngridientMenu/WBP_IngridientMenu_Auto6.uasset'
+[2026.12.07-11.08.22:355][ 29]LogFileHelpers: Auto-saving content packages took 0.052
+[2026.12.07-11.13.52:119][732]LogSlate: Window 'Change Variable Type' being destroyed
+[2026.12.07-11.14.21:807][262]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 19824.333984
+[2026.12.07-11.14.22:107][298]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-11.14.22:107][298]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 19824.613281, Update Interval: 304.528351
+[2026.12.07-11.18.22:283][709]LogUObjectHash: Compacting FUObjectHashTables data took   1.27ms
+[2026.12.07-11.18.22:284][709]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/Levels/Game_Core/GameCore' took 0.027
+[2026.12.07-11.18.22:285][709]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu] ([2] browsable assets)...
+[2026.12.07-11.18.22:288][709]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Widgets/IngridientMenu/WBP_IngridientMenu.WBP_IngridientMenu]
+[2026.12.07-11.18.22:288][709]OBJ SavePackage: Finished generating thumbnails for package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu]
+[2026.12.07-11.18.22:308][709]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Widgets/IngridientMenu/WBP_IngridientMenu_Auto7
+[2026.12.07-11.18.22:309][709]LogSavePackage: Moving 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Saved/WBP_IngridientMenu_Auto730B81EBF41F27074876CEC8158373422.tmp' to 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Saved/Autosaves/Game/Widgets/IngridientMenu/WBP_IngridientMenu_Auto7.uasset'
+[2026.12.07-11.18.22:342][709]LogFileHelpers: Auto-saving content packages took 0.057
+[2026.12.07-11.20.13:089][931]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 20156.347656
+[2026.12.07-11.20.13:390][967]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-11.20.13:390][967]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 20156.621094, Update Interval: 340.148926
+[2026.12.07-11.22.42:725][765]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.07-11.22.42:741][765]LogPlayLevel: [PlayLevel] Compiling WBP_IngridientMenu before play...
+[2026.12.07-11.22.42:749][765]LogClass: Warning: Type mismatch in IngredientListText of WBP_IngridientMenu_C - Previous (ArrayProperty) Current(StrProperty) in package: FObjectReader
+[2026.12.07-11.22.42:818][765]LogUObjectHash: Compacting FUObjectHashTables data took   1.30ms
+[2026.12.07-11.22.42:821][765]LogPlayLevel: PlayLevel: Blueprint regeneration took 81 ms (1 blueprints)
+[2026.12.07-11.22.42:821][765]LogPlayLevel: Creating play world package: /Game/Levels/Game_Core/UEDPIE_0_GameCore
+[2026.12.07-11.22.42:823][765]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001266s)
+[2026.12.07-11.22.42:823][765]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Levels/Game_Core/GameCore.GameCore to /Game/Levels/Game_Core/UEDPIE_0_GameCore.GameCore (0.001301s)
+[2026.12.07-11.22.42:844][765]LogUObjectHash: Compacting FUObjectHashTables data took   1.04ms
+[2026.12.07-11.22.42:845][765]LogChaosDD: Creating Chaos Debug Draw Scene for world GameCore
+[2026.12.07-11.22.42:847][765]LogPlayLevel: PIE: World Init took: (0.002116s)
+[2026.12.07-11.22.42:848][765]LogAudio: Display: Creating Audio Device:                 Id: 7, Scope: Unique, Realtime: True
+[2026.12.07-11.22.42:848][765]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.07-11.22.42:848][765]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.07-11.22.42:848][765]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.07-11.22.42:848][765]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.07-11.22.42:848][765]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.07-11.22.42:849][765]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.07-11.22.42:849][765]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.07-11.22.42:849][765]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.07-11.22.42:849][765]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.07-11.22.42:849][765]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.07-11.22.42:849][765]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.07-11.22.42:850][765]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.07-11.22.42:867][765]LogAudioMixer: Display: Using Audio Hardware Device Realtek Digital Output (Realtek(R) Audio)
+[2026.12.07-11.22.42:867][765]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.07-11.22.42:867][765]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.07-11.22.42:867][765]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.07-11.22.42:868][765]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=7
+[2026.12.07-11.22.42:868][765]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=7
+[2026.12.07-11.22.42:869][765]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=7
+[2026.12.07-11.22.42:869][765]LogInit: FAudioDevice initialized with ID 7.
+[2026.12.07-11.22.42:869][765]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=7
+[2026.12.07-11.22.42:869][765]LogAudio: Display: Audio Device (ID: 7) registered with world 'GameCore'.
+[2026.12.07-11.22.42:870][765]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 7
+[2026.12.07-11.22.42:926][765]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.07-11.22.42:927][765]LogLoad: Game class is 'BP_TopDownGameMode_C'
+[2026.12.07-11.22.42:928][765]LogWorld: Bringing World /Game/Levels/Game_Core/UEDPIE_0_GameCore.GameCore up for play (max tick rate 0) at 2026.12.07-18.22.42
+[2026.12.07-11.22.42:928][765]LogWorld: Bringing up level for play took: 0.000947
+[2026.12.07-11.22.42:931][765]LogOnline: OSS: Created online subsystem instance for: :Context_14
+[2026.12.07-11.22.42:938][765]PIE: Server logged in
+[2026.12.07-11.22.42:939][765]PIE: Play in editor total start time 0.199 seconds.
+[2026.12.07-11.22.43:032][766]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.07-11.23.37:205][474]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.07-11.23.37:205][474]LogWorld: BeginTearingDown for /Game/Levels/Game_Core/UEDPIE_0_GameCore
+[2026.12.07-11.23.37:205][474]LogSlate: Window 'KNEIN_Gamje_project Preview [NetMode: Standalone 0]  (64-bit/PC D3D SM6)' being destroyed
+[2026.12.07-11.23.37:207][474]LogWorld: UWorld::CleanupWorld for GameCore, bSessionEnded=true, bCleanupResources=true
+[2026.12.07-11.23.37:208][474]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.07-11.23.37:208][474]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.07-11.23.37:214][474]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.07-11.23.37:237][474]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 7
+[2026.12.07-11.23.37:237][474]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7, StreamState=4
+[2026.12.07-11.23.37:239][474]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7, StreamState=2
+[2026.12.07-11.23.37:244][474]LogUObjectHash: Compacting FUObjectHashTables data took   1.26ms
+[2026.12.07-11.23.37:277][476]LogPlayLevel: Display: Destroying online subsystem :Context_14
+[2026.12.07-11.26.52:820][296]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 20542.642578
+[2026.12.07-11.26.53:111][331]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-11.26.53:111][331]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 20542.912109, Update Interval: 344.137085
+[2026.12.07-11.29.16:711][487]LogUObjectHash: Compacting FUObjectHashTables data took   1.13ms
+[2026.12.07-11.29.16:713][487]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/Levels/Game_Core/GameCore' took 0.027
+[2026.12.07-11.29.16:714][487]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu] ([2] browsable assets)...
+[2026.12.07-11.29.16:716][487]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Widgets/IngridientMenu/WBP_IngridientMenu.WBP_IngridientMenu]
+[2026.12.07-11.29.16:716][487]OBJ SavePackage: Finished generating thumbnails for package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu]
+[2026.12.07-11.29.16:738][487]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Widgets/IngridientMenu/WBP_IngridientMenu_Auto8
+[2026.12.07-11.29.16:738][487]LogSavePackage: Moving 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Saved/WBP_IngridientMenu_Auto88AFAE549471393622D3F9DA91C4275CB.tmp' to 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Saved/Autosaves/Game/Widgets/IngridientMenu/WBP_IngridientMenu_Auto8.uasset'
+[2026.12.07-11.29.16:738][487]LogFileHelpers: Auto-saving content packages took 0.026
+[2026.12.07-11.29.37:791][  0]LogUObjectHash: Compacting FUObjectHashTables data took   1.00ms
+[2026.12.07-11.29.41:173][384]LogUObjectHash: Compacting FUObjectHashTables data took   1.07ms
+[2026.12.07-11.29.41:177][384]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.07-11.29.41:252][384]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu] ([2] browsable assets)...
+[2026.12.07-11.29.41:255][384]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Widgets/IngridientMenu/WBP_IngridientMenu.WBP_IngridientMenu]
+[2026.12.07-11.29.41:255][384]OBJ SavePackage: Finished generating thumbnails for package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu]
+[2026.12.07-11.29.41:276][384]LogSavePackage: Moving output files for package: /Game/Widgets/IngridientMenu/WBP_IngridientMenu
+[2026.12.07-11.29.41:276][384]LogSavePackage: Moving 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Saved/WBP_IngridientMenu05D9EA444DBC32EB5FC57D8EAE5443DF.tmp' to 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Content/Widgets/IngridientMenu/WBP_IngridientMenu.uasset'
+[2026.12.07-11.29.41:283][384]LogFileHelpers: InternalPromptForCheckoutAndSave took 105.240 ms (total: 758.604 ms)
+[2026.12.07-11.29.41:354][384]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.07-11.29.41:354][384]LogContentValidation: Enabled validators:
+[2026.12.07-11.29.41:354][384]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.07-11.29.41:354][384]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.07-11.29.41:354][384]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.07-11.29.41:354][384]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.07-11.29.41:354][384]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.07-11.29.41:354][384]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.07-11.29.41:355][384]AssetCheck: /Game/Widgets/IngridientMenu/WBP_IngridientMenu Validating asset
+[2026.12.07-11.29.53:367][823]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.07-11.29.53:380][823]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.07-11.29.53:380][823]LogPlayLevel: Creating play world package: /Game/Levels/Game_Core/UEDPIE_0_GameCore
+[2026.12.07-11.29.53:381][823]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001001s)
+[2026.12.07-11.29.53:381][823]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Levels/Game_Core/GameCore.GameCore to /Game/Levels/Game_Core/UEDPIE_0_GameCore.GameCore (0.001060s)
+[2026.12.07-11.29.53:401][823]LogUObjectHash: Compacting FUObjectHashTables data took   1.05ms
+[2026.12.07-11.29.53:403][823]LogChaosDD: Creating Chaos Debug Draw Scene for world GameCore
+[2026.12.07-11.29.53:404][823]LogPlayLevel: PIE: World Init took: (0.001551s)
+[2026.12.07-11.29.53:405][823]LogAudio: Display: Creating Audio Device:                 Id: 8, Scope: Unique, Realtime: True
+[2026.12.07-11.29.53:405][823]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.07-11.29.53:405][823]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.07-11.29.53:405][823]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.07-11.29.53:405][823]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.07-11.29.53:405][823]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.07-11.29.53:405][823]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.07-11.29.53:405][823]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.07-11.29.53:405][823]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.07-11.29.53:405][823]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.07-11.29.53:405][823]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.07-11.29.53:405][823]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.07-11.29.53:407][823]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.07-11.29.53:421][823]LogAudioMixer: Display: Using Audio Hardware Device Realtek Digital Output (Realtek(R) Audio)
+[2026.12.07-11.29.53:421][823]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.07-11.29.53:421][823]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.07-11.29.53:421][823]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.07-11.29.53:422][823]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=8
+[2026.12.07-11.29.53:422][823]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=8
+[2026.12.07-11.29.53:423][823]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=8
+[2026.12.07-11.29.53:423][823]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=8
+[2026.12.07-11.29.53:423][823]LogInit: FAudioDevice initialized with ID 8.
+[2026.12.07-11.29.53:423][823]LogAudio: Display: Audio Device (ID: 8) registered with world 'GameCore'.
+[2026.12.07-11.29.53:423][823]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 8
+[2026.12.07-11.29.53:482][823]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.07-11.29.53:482][823]LogLoad: Game class is 'BP_TopDownGameMode_C'
+[2026.12.07-11.29.53:483][823]LogWorld: Bringing World /Game/Levels/Game_Core/UEDPIE_0_GameCore.GameCore up for play (max tick rate 0) at 2026.12.07-18.29.53
+[2026.12.07-11.29.53:483][823]LogWorld: Bringing up level for play took: 0.000776
+[2026.12.07-11.29.53:485][823]LogOnline: OSS: Created online subsystem instance for: :Context_15
+[2026.12.07-11.29.53:492][823]PIE: Server logged in
+[2026.12.07-11.29.53:493][823]PIE: Play in editor total start time 0.113 seconds.
+[2026.12.07-11.29.53:552][824]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.07-11.30.04:725][841]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.07-11.30.04:725][841]LogWorld: BeginTearingDown for /Game/Levels/Game_Core/UEDPIE_0_GameCore
+[2026.12.07-11.30.04:725][841]LogSlate: Window 'KNEIN_Gamje_project Preview [NetMode: Standalone 0]  (64-bit/PC D3D SM6)' being destroyed
+[2026.12.07-11.30.04:727][841]LogWorld: UWorld::CleanupWorld for GameCore, bSessionEnded=true, bCleanupResources=true
+[2026.12.07-11.30.04:727][841]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.07-11.30.04:727][841]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.07-11.30.04:733][841]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.07-11.30.04:756][841]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.07-11.30.04:756][841]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 8
+[2026.12.07-11.30.04:756][841]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=8, StreamState=4
+[2026.12.07-11.30.04:758][841]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=8, StreamState=2
+[2026.12.07-11.30.04:764][841]LogUObjectHash: Compacting FUObjectHashTables data took   1.35ms
+[2026.12.07-11.30.04:805][844]LogPlayLevel: Display: Destroying online subsystem :Context_15
+[2026.12.07-11.31.59:904][530]LogEditorTransaction: Undo Move Node
+[2026.12.07-11.33.19:009][930]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 20909.164062
+[2026.12.07-11.33.19:309][966]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-11.33.19:309][966]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 20909.441406, Update Interval: 354.644012
+[2026.12.07-11.33.47:935][329]LogEditorTransaction: Undo Move Node
+[2026.12.07-11.34.35:935][985]LogUObjectHash: Compacting FUObjectHashTables data took   1.39ms
+[2026.12.07-11.34.39:443][377]LogUObjectHash: Compacting FUObjectHashTables data took   1.11ms
+[2026.12.07-11.34.39:448][377]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.07-11.34.39:520][377]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu] ([2] browsable assets)...
+[2026.12.07-11.34.39:523][377]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Widgets/IngridientMenu/WBP_IngridientMenu.WBP_IngridientMenu]
+[2026.12.07-11.34.39:523][377]OBJ SavePackage: Finished generating thumbnails for package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu]
+[2026.12.07-11.34.39:545][377]LogSavePackage: Moving output files for package: /Game/Widgets/IngridientMenu/WBP_IngridientMenu
+[2026.12.07-11.34.39:545][377]LogSavePackage: Moving 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Saved/WBP_IngridientMenu015542CA4DDAE60BEC0F31B0FD5969A7.tmp' to 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Content/Widgets/IngridientMenu/WBP_IngridientMenu.uasset'
+[2026.12.07-11.34.39:551][377]LogFileHelpers: InternalPromptForCheckoutAndSave took 102.952 ms (total: 861.557 ms)
+[2026.12.07-11.34.39:609][377]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.07-11.34.39:609][377]LogContentValidation: Enabled validators:
+[2026.12.07-11.34.39:609][377]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.07-11.34.39:609][377]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.07-11.34.39:609][377]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.07-11.34.39:609][377]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.07-11.34.39:609][377]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.07-11.34.39:609][377]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.07-11.34.39:610][377]AssetCheck: /Game/Widgets/IngridientMenu/WBP_IngridientMenu Validating asset
+[2026.12.07-11.35.07:088][651]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.07-11.35.07:102][651]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.07-11.35.07:102][651]LogPlayLevel: Creating play world package: /Game/Levels/Game_Core/UEDPIE_0_GameCore
+[2026.12.07-11.35.07:103][651]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001010s)
+[2026.12.07-11.35.07:103][651]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Levels/Game_Core/GameCore.GameCore to /Game/Levels/Game_Core/UEDPIE_0_GameCore.GameCore (0.001040s)
+[2026.12.07-11.35.07:124][651]LogUObjectHash: Compacting FUObjectHashTables data took   1.19ms
+[2026.12.07-11.35.07:126][651]LogChaosDD: Creating Chaos Debug Draw Scene for world GameCore
+[2026.12.07-11.35.07:128][651]LogPlayLevel: PIE: World Init took: (0.001521s)
+[2026.12.07-11.35.07:128][651]LogAudio: Display: Creating Audio Device:                 Id: 9, Scope: Unique, Realtime: True
+[2026.12.07-11.35.07:128][651]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.07-11.35.07:128][651]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.07-11.35.07:128][651]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.07-11.35.07:128][651]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.07-11.35.07:128][651]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.07-11.35.07:128][651]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.07-11.35.07:128][651]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.07-11.35.07:128][651]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.07-11.35.07:128][651]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.07-11.35.07:128][651]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.07-11.35.07:128][651]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.07-11.35.07:130][651]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.07-11.35.07:143][651]LogAudioMixer: Display: Using Audio Hardware Device Realtek Digital Output (Realtek(R) Audio)
+[2026.12.07-11.35.07:144][651]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.07-11.35.07:144][651]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.07-11.35.07:144][651]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.07-11.35.07:145][651]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=9
+[2026.12.07-11.35.07:145][651]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=9
+[2026.12.07-11.35.07:146][651]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=9
+[2026.12.07-11.35.07:146][651]LogInit: FAudioDevice initialized with ID 9.
+[2026.12.07-11.35.07:146][651]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=9
+[2026.12.07-11.35.07:146][651]LogAudio: Display: Audio Device (ID: 9) registered with world 'GameCore'.
+[2026.12.07-11.35.07:146][651]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 9
+[2026.12.07-11.35.07:209][651]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.07-11.35.07:209][651]LogLoad: Game class is 'BP_TopDownGameMode_C'
+[2026.12.07-11.35.07:210][651]LogWorld: Bringing World /Game/Levels/Game_Core/UEDPIE_0_GameCore.GameCore up for play (max tick rate 0) at 2026.12.07-18.35.07
+[2026.12.07-11.35.07:211][651]LogWorld: Bringing up level for play took: 0.000684
+[2026.12.07-11.35.07:213][651]LogOnline: OSS: Created online subsystem instance for: :Context_16
+[2026.12.07-11.35.07:220][651]PIE: Server logged in
+[2026.12.07-11.35.07:221][651]PIE: Play in editor total start time 0.12 seconds.
+[2026.12.07-11.35.07:279][652]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.07-11.35.18:663][579]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.07-11.35.18:663][579]LogWorld: BeginTearingDown for /Game/Levels/Game_Core/UEDPIE_0_GameCore
+[2026.12.07-11.35.18:663][579]LogSlate: Window 'KNEIN_Gamje_project Preview [NetMode: Standalone 0]  (64-bit/PC D3D SM6)' being destroyed
+[2026.12.07-11.35.18:665][579]LogWorld: UWorld::CleanupWorld for GameCore, bSessionEnded=true, bCleanupResources=true
+[2026.12.07-11.35.18:666][579]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.07-11.35.18:666][579]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.07-11.35.18:671][579]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.07-11.35.18:694][579]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.07-11.35.18:694][579]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 9
+[2026.12.07-11.35.18:694][579]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=9, StreamState=4
+[2026.12.07-11.35.18:696][579]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=9, StreamState=2
+[2026.12.07-11.35.18:702][579]LogUObjectHash: Compacting FUObjectHashTables data took   1.48ms
+[2026.12.07-11.35.18:730][580]LogPlayLevel: Display: Destroying online subsystem :Context_16
+[2026.12.07-11.37.14:079][329]LogUObjectHash: Compacting FUObjectHashTables data took   1.20ms
+[2026.12.07-11.37.17:033][659]LogUObjectHash: Compacting FUObjectHashTables data took   1.03ms
+[2026.12.07-11.37.17:039][659]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.07-11.37.17:110][659]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu] ([2] browsable assets)...
+[2026.12.07-11.37.17:112][659]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/Widgets/IngridientMenu/WBP_IngridientMenu.WBP_IngridientMenu]
+[2026.12.07-11.37.17:112][659]OBJ SavePackage: Finished generating thumbnails for package [/Game/Widgets/IngridientMenu/WBP_IngridientMenu]
+[2026.12.07-11.37.17:135][659]LogSavePackage: Moving output files for package: /Game/Widgets/IngridientMenu/WBP_IngridientMenu
+[2026.12.07-11.37.17:135][659]LogSavePackage: Moving 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Saved/WBP_IngridientMenu7F7BF666403A4E31BA3478B7E18A0B14.tmp' to 'D:/Alvaro Berlyn Virgiantara/Pre-Production/Programming/K-NEIN 1st Game Project/k-nein_game-program/KNEIN_Gamje_project/Content/Widgets/IngridientMenu/WBP_IngridientMenu.uasset'
+[2026.12.07-11.37.17:142][659]LogFileHelpers: InternalPromptForCheckoutAndSave took 102.818 ms (total: 964.375 ms)
+[2026.12.07-11.37.17:215][659]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.07-11.37.17:215][659]LogContentValidation: Enabled validators:
+[2026.12.07-11.37.17:215][659]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.07-11.37.17:215][659]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.07-11.37.17:215][659]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.07-11.37.17:215][659]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.07-11.37.17:215][659]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.07-11.37.17:215][659]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.07-11.37.17:216][659]AssetCheck: /Game/Widgets/IngridientMenu/WBP_IngridientMenu Validating asset
+[2026.12.07-11.37.19:503][931]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.07-11.37.19:517][931]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.07-11.37.19:517][931]LogPlayLevel: Creating play world package: /Game/Levels/Game_Core/UEDPIE_0_GameCore
+[2026.12.07-11.37.19:518][931]LogPlayLevel: PIE: StaticDuplicateObject took: (0.000959s)
+[2026.12.07-11.37.19:518][931]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Levels/Game_Core/GameCore.GameCore to /Game/Levels/Game_Core/UEDPIE_0_GameCore.GameCore (0.000986s)
+[2026.12.07-11.37.19:539][931]LogUObjectHash: Compacting FUObjectHashTables data took   1.16ms
+[2026.12.07-11.37.19:540][931]LogChaosDD: Creating Chaos Debug Draw Scene for world GameCore
+[2026.12.07-11.37.19:541][931]LogPlayLevel: PIE: World Init took: (0.001456s)
+[2026.12.07-11.37.19:542][931]LogAudio: Display: Creating Audio Device:                 Id: 10, Scope: Unique, Realtime: True
+[2026.12.07-11.37.19:542][931]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.07-11.37.19:542][931]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.07-11.37.19:542][931]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.07-11.37.19:542][931]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.07-11.37.19:542][931]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.07-11.37.19:542][931]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.07-11.37.19:542][931]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.07-11.37.19:542][931]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.07-11.37.19:542][931]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.07-11.37.19:542][931]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.07-11.37.19:542][931]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.07-11.37.19:544][931]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.07-11.37.19:557][931]LogAudioMixer: Display: Using Audio Hardware Device Realtek Digital Output (Realtek(R) Audio)
+[2026.12.07-11.37.19:558][931]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.07-11.37.19:558][931]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.07-11.37.19:558][931]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.07-11.37.19:559][931]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=10
+[2026.12.07-11.37.19:559][931]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=10
+[2026.12.07-11.37.19:560][931]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=10
+[2026.12.07-11.37.19:561][931]LogInit: FAudioDevice initialized with ID 10.
+[2026.12.07-11.37.19:561][931]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=10
+[2026.12.07-11.37.19:561][931]LogAudio: Display: Audio Device (ID: 10) registered with world 'GameCore'.
+[2026.12.07-11.37.19:561][931]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 10
+[2026.12.07-11.37.19:620][931]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.07-11.37.19:620][931]LogLoad: Game class is 'BP_TopDownGameMode_C'
+[2026.12.07-11.37.19:621][931]LogWorld: Bringing World /Game/Levels/Game_Core/UEDPIE_0_GameCore.GameCore up for play (max tick rate 0) at 2026.12.07-18.37.19
+[2026.12.07-11.37.19:621][931]LogWorld: Bringing up level for play took: 0.000783
+[2026.12.07-11.37.19:624][931]LogOnline: OSS: Created online subsystem instance for: :Context_17
+[2026.12.07-11.37.19:631][931]PIE: Server logged in
+[2026.12.07-11.37.19:632][931]PIE: Play in editor total start time 0.114 seconds.
+[2026.12.07-11.37.19:693][932]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.07-11.37.29:524][759]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.07-11.37.29:524][759]LogWorld: BeginTearingDown for /Game/Levels/Game_Core/UEDPIE_0_GameCore
+[2026.12.07-11.37.29:524][759]LogSlate: Window 'KNEIN_Gamje_project Preview [NetMode: Standalone 0]  (64-bit/PC D3D SM6)' being destroyed
+[2026.12.07-11.37.29:525][759]LogWorld: UWorld::CleanupWorld for GameCore, bSessionEnded=true, bCleanupResources=true
+[2026.12.07-11.37.29:526][759]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.07-11.37.29:526][759]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.07-11.37.29:530][759]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.07-11.37.29:555][759]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.07-11.37.29:555][759]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 10
+[2026.12.07-11.37.29:555][759]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=10, StreamState=4
+[2026.12.07-11.37.29:556][759]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=10, StreamState=2
+[2026.12.07-11.37.29:562][759]LogUObjectHash: Compacting FUObjectHashTables data took   1.29ms
+[2026.12.07-11.37.29:597][761]LogPlayLevel: Display: Destroying online subsystem :Context_17
+[2026.12.07-11.40.06:341][524]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 21296.179688
+[2026.12.07-11.40.06:623][558]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-11.40.06:624][558]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 21296.437500, Update Interval: 340.485840
+[2026.12.07-11.42.03:258][554]LogDerivedDataCache: C:/Users/student/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2026.12.07-11.46.39:899][745]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 21667.246094
+[2026.12.07-11.46.40:200][781]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-11.46.40:200][781]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 21667.521484, Update Interval: 308.619049
+[2026.12.07-11.52.40:277][989]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 22006.886719
+[2026.12.07-11.52.40:568][ 24]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-11.52.40:568][ 24]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 22007.152344, Update Interval: 317.450470
+[2026.12.07-11.58.57:428][229]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 22362.546875
+[2026.12.07-11.58.57:762][269]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-11.58.57:762][269]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 22362.853516, Update Interval: 326.855072
+[2026.12.07-12.05.19:727][ 65]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 22723.220703
+[2026.12.07-12.05.20:118][112]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-12.05.20:118][112]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 22723.583984, Update Interval: 344.519775
+[2026.12.07-12.11.44:218][188]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 23086.820312
+[2026.12.07-12.11.44:525][225]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-12.11.44:526][225]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 23087.103516, Update Interval: 353.798035
+[2026.12.07-12.18.20:819][773]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 23460.798828
+[2026.12.07-12.18.21:118][809]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-12.18.21:118][809]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 23461.074219, Update Interval: 347.356171
+[2026.12.07-12.24.52:001][703]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 23829.835938
+[2026.12.07-12.24.52:301][739]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-12.24.52:301][739]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 23830.113281, Update Interval: 356.790070
+[2026.12.07-12.31.28:672][288]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 24203.728516
+[2026.12.07-12.31.28:988][326]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.07-12.31.28:988][326]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 24204.017578, Update Interval: 359.536743
